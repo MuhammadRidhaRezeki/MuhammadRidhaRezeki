@@ -14,7 +14,7 @@
 ## About me
 
 
-Informatics Engineering student at Politeknik Negeri Lhokseumawe with a strong focus on web and backend development. I build web applications and academic database systems with PHP, Laravel, JavaScript, MySQL, and PostgreSQL, and I work as an **AI Trainer at Outlier** — evaluating and ranking AI model responses, writing and refining prompts, and fact-checking technical content. Comfortable with REST APIs, MVC architecture, CRUD, and relational database design; Git for version control; a fast learner who works well independently and in a team.
+Informatics Engineering student at Politeknik Negeri Lhokseumawe with a strong focus on web and backend development. I build web applications and academic database systems with PHP, Laravel, JavaScript, MySQL, and PostgreSQL, and I work as an **AI Trainer at Outlier**  evaluating and ranking AI model responses, writing and refining prompts, and fact-checking technical content. Comfortable with REST APIs, MVC architecture, CRUD, and relational database design; Git for version control; a fast learner who works well independently and in a team.
 
 
 ## Tech stack

@@ -28,7 +28,7 @@ Informatics Engineering student at Politeknik Negeri Lhokseumawe with a strong f
 
 ## Experience
 
-**AI Trainer — Outlier** *(February 2026 – May 2026)*
+**AI Trainer  Outlier** *(February 2026 – May 2026)*
 
 - Evaluate and compare AI model responses based on accuracy, completeness, clarity, and compliance with instructions
 - Write and refine prompts and high-quality reference answers to support Indonesian language model training
@@ -56,18 +56,18 @@ Informatics Engineering student at Politeknik Negeri Lhokseumawe with a strong f
 
 Hands-on security lab projects, built and documented for learning. **Authorized use only** — run them only on devices and systems you own or have explicit permission to test.
 
-- **[remote-admin-lab](https://github.com/MuhammadRidhaRezeki/remote-admin-lab)** — Two-way remote administration lab for Windows: FastAPI server, WebSocket/TLS transport, SQLite audit database, and an admin dashboard; sensitive actions require admin approval and local user confirmation — no hidden persistence or credential harvesting
-- **[AndroidRAT](https://github.com/MuhammadRidhaRezeki/AndroidRAT)** — Kotlin Android lab implant running as a foreground service, discovering its console over UDP broadcast and receiving commands over a TCP JSON connection; source code only, for devices or emulators you control
-- **[Keylogger-Lab](https://github.com/MuhammadRidhaRezeki/Keylogger-Lab)** — Educational input-logging lab (Python/Tkinter) that records typing inside its own text field to demonstrate how keystroke logging and log formats work
+- **[remote-admin-lab](https://github.com/MuhammadRidhaRezeki/remote-admin-lab)**  Two-way remote administration lab for Windows: FastAPI server, WebSocket/TLS transport, SQLite audit database, and an admin dashboard; sensitive actions require admin approval and local user confirmation  no hidden persistence or credential harvesting
+- **[AndroidRAT](https://github.com/MuhammadRidhaRezeki/AndroidRAT)**  Kotlin Android lab implant running as a foreground service, discovering its console over UDP broadcast and receiving commands over a TCP JSON connection; source code only, for devices or emulators you control
+- **[Keylogger-Lab](https://github.com/MuhammadRidhaRezeki/Keylogger-Lab)**  Educational input-logging lab (Python/Tkinter) that records typing inside its own text field to demonstrate how keystroke logging and log formats work
 
 ## Education
 
-- **Politeknik Negeri Lhokseumawe** — D4 (Bachelor of Applied Science), Informatics Engineering *(2024 – present)*
-- **SMA Negeri 1 Lhokseumawe** — Science major (IPA) *(2021 – 2024)*
+- **Politeknik Negeri Lhokseumawe**  D4 (Bachelor of Applied Science), Informatics Engineering *(2024 – present)*
+- **SMA Negeri 1 Lhokseumawe** Science major (IPA) *(2021 – 2024)*
 
 ## Certification
 
-- Junior Web Developer — Digital Talent Scholarship (Kominfo)
+- Junior Web Developer Digital Talent Scholarship (Kominfo)
 
 ## GitHub stats
 
